@@ -70,6 +70,7 @@ def test_Anki_rejects_non_string_values(anki_cls):
         anki_cls(words={"python": 1})
         assert False, "При создании экземпляра класса, параметр `words` должен быть словарём, где все значения - строки."
 
+
 def test_Anki_rejects_mixed_invalid_types(anki_cls):
     """Должен отклонять смешанные невалидные типы"""
     with pytest.raises(ValueError):
